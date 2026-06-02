@@ -1,0 +1,6 @@
+streamlit>=1.30.0
+sqlalchemy>=2.0
+zxcvbn>=4.4.28
+pandas>=2.0
+numpy>=1.24
+openai>=1.0
